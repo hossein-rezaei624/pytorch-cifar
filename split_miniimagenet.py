@@ -1,3 +1,4 @@
+
 === CIL ACC (CGR − CSReL-CL-Prv) ===
   cell                             mean     std    p-value   sig
   Split CIFAR-100 b=500          +1.330   0.963    0.03659    *+
